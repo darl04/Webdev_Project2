@@ -30,7 +30,7 @@ class UserFixtures extends Fixture
 
        $user = new User();
          $user->setUsername('user');
-         $user->setEmail('lexie152004@gmail.com');
+         $user->setEmail('lexie200417@gmail.com');
        $user->setRoles(['ROLE_USER']);
          $user->setIsVerified(true);
          $user->setVerificationToken('seed-user-token');
@@ -40,7 +40,7 @@ class UserFixtures extends Fixture
 
        $staff = new User();
          $staff->setUsername('staff');
-         $staff->setEmail('lexie200417@gmail.com');
+         $staff->setEmail('lexie152004@gmail.com');
        $staff->setRoles(['ROLE_STAFF']);
          $staff->setIsVerified(true);
          $staff->setVerificationToken('seed-staff-token');
